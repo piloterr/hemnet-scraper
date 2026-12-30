@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "malmo")
+	params.Set("query", "https://www.hemnet.se/bostader?location_ids%5B%5D=17989")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/hemnet/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

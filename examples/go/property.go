@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.hemnet.se/bostad/radhus-3rum-skanors-vangar-vellinge-kommun-basunallen-27-21705205")
+	params.Set("query", "https://www.hemnet.se/bostad/villa-14rum-limhamn-malmo-kommun-gamla-gatan-6-21774468")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/hemnet/property?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

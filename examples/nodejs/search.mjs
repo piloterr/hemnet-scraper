@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "malmo",
+  "query": "https://www.hemnet.se/bostader?location_ids%5B%5D=17989",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/hemnet/search?${params}`, {

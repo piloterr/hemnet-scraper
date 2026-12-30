@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node property.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.hemnet.se/bostad/radhus-3rum-skanors-vangar-vellinge-kommun-basunallen-27-21705205",
+  "query": "https://www.hemnet.se/bostad/villa-14rum-limhamn-malmo-kommun-gamla-gatan-6-21774468",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/hemnet/property?${params}`, {

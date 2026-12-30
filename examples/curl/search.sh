@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/hemnet/search" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=malmo
+  --data-urlencode 'query=https://www.hemnet.se/bostader?location_ids%5B%5D=17989'

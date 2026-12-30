@@ -14,7 +14,7 @@ public class SearchExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("malmo");
+        String query = "query=" + enc("https://www.hemnet.se/bostader?location_ids%5B%5D=17989");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/hemnet/search?" + query))

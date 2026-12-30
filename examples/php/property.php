@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php property.php
 
 $params = http_build_query([
-    'query' => 'https://www.hemnet.se/bostad/radhus-3rum-skanors-vangar-vellinge-kommun-basunallen-27-21705205',
+    'query' => 'https://www.hemnet.se/bostad/villa-14rum-limhamn-malmo-kommun-gamla-gatan-6-21774468',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/hemnet/property?' . $params);

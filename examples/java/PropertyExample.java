@@ -14,7 +14,7 @@ public class PropertyExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.hemnet.se/bostad/radhus-3rum-skanors-vangar-vellinge-kommun-basunallen-27-21705205");
+        String query = "query=" + enc("https://www.hemnet.se/bostad/villa-14rum-limhamn-malmo-kommun-gamla-gatan-6-21774468");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/hemnet/property?" + query))

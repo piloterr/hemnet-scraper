@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/hemnet/search")
-uri.query = URI.encode_www_form('query' => 'malmo')
+uri.query = URI.encode_www_form('query' => 'https://www.hemnet.se/bostader?location_ids%5B%5D=17989')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

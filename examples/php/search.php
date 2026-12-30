@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'malmo',
+    'query' => 'https://www.hemnet.se/bostader?location_ids%5B%5D=17989',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/hemnet/search?' . $params);
